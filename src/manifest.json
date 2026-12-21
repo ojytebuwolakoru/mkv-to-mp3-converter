@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "MKV to MP3 Converter Demo",
+  "version": "0.1.0",
+  "description": "Interactive interface demonstration only. Audio files are not converted or uploaded.",
+  "action": {
+    "default_title": "MKV to MP3 Converter Demo",
+    "default_popup": "popup.html"
+  }
+}
